@@ -1,0 +1,23 @@
+// Boutons
+.btn {
+  @include button-style($primary-color, white);
+}
+
+// Cartes pour les articles
+.card {
+  background: white;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+// Badges (pour les tags)
+.badge {
+  display: inline-block;
+  background-color: $accent-color;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin-right: 5px;
+}

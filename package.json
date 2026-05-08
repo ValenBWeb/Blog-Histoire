@@ -1,0 +1,13 @@
+{
+  "name": "blog-histoire",
+  "version": "1.0.0",
+  "description": "Mon blog sur l'Histoire pour suivre mon apprentissage et ma compréhension de l'Homme.",
+  "scripts": {
+    "sass": "sass src/sass/main.scss src/css/style.css --watch",
+    "start": "live-server"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "sass": "^1.63.2"
+  }
+}
